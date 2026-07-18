@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing Animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Java+Architect+%7C+19%2B+Years+of+Experience;Cloud+Native+%7C+AI+Agents+%7C+Event-Driven+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=F7A41D&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Technical+Architect+%7C+19%2B+Years+of+Experience;Cloud+Native+%7C+AI+Agents+%7C+Event-Driven+Systems)](https://git.io/typing-svg)
 
 <!-- Profile Views -->
 ![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=00d9ff&style=for-the-badge&label=PROFILE+VIEWS)
@@ -29,7 +29,7 @@ location: India
 - 🤖 Exploring **AI Agents & Generative AI** for intelligent automation
 - 📡 Passionate about **Observability, OpenTelemetry**, and production excellence
 - ⚡ Advocate for **Event-Driven Architecture** and **Domain-Driven Design**
-- 🎯 Certified across **AWS (6x), CKAD, TOGAF 9.1, Java Enterprise Architecture**
+- 🎯 Certified across **AWS (6x), CKAD, TOGAF 9.1, Inava Enterprise Architecture**
 
 ---
 
